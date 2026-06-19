@@ -1,0 +1,12 @@
+{
+  "name": "english-coach",
+  "description": "Silently corrects your English by recasting it back naturally during normal work — implicit language learning with zero studying.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Vany",
+    "email": "vanyclaude@chainnodes.org"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/vany/english-coach",
+  "keywords": ["english", "language-learning", "esl", "coaching"]
+}

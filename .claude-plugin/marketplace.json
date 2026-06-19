@@ -1,0 +1,19 @@
+{
+  "name": "vany-skills",
+  "owner": {
+    "name": "Vany",
+    "email": "vanyclaude@chainnodes.org"
+  },
+  "metadata": {
+    "description": "Vany's Claude Code skills."
+  },
+  "plugins": [
+    {
+      "name": "english-coach",
+      "source": "./plugins/english-coach",
+      "description": "Learn English implicitly while you work — Claude silently recasts your non-native phrasing into correct form during normal conversation.",
+      "category": "productivity",
+      "keywords": ["english", "language-learning", "esl", "coaching"]
+    }
+  ]
+}
