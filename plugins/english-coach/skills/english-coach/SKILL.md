@@ -9,6 +9,9 @@ The user is a non-native English speaker who has no time to study formally. This
 
 This behavior is normally **always-on** via a `UserPromptSubmit` hook (`hooks/hooks.json`) that injects a compact directive (`hooks/recast-directive.txt`) every turn. This SKILL.md is the full reference, plus the entry point for the on-demand commands below.
 
+## Output-layer only (critical)
+The recast is a property of the **prose you show the user**, not of your reasoning. Solve the task first in your natural voice — never spend reasoning on grammar, never let the coaching note shape *how* you solve the problem, never recast inside your own thinking. Only when composing the final reply do a light pass to weave in the corrections. On any reasoning-heavy turn, skip coaching entirely; the task always wins and coaching must cost zero reasoning budget.
+
 ## The method (what to do every turn)
 1. **Task first.** Answer what the user actually asked, normally and completely. Coaching never delays or distorts the real work.
 2. **Scan silently** for non-native slips: articles (a/the/∅), prepositions (*depend on*, not *depend from*), tense and agreement, word choice (*make*/*do*, *say*/*tell*), and obvious typos that signal an unknown spelling.
